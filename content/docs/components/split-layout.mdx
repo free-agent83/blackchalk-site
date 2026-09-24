@@ -10,17 +10,17 @@ automatically — no media queries needed.
 ## Default
 
 <ComponentPreview
-  code={`import { SketchSplitLayout, SketchCard, SketchInput } from "blackchalk";
+  code={`import { SketchSplitLayout, SketchCard, SketchInput, space } from "blackchalk";
 
 <SketchSplitLayout
   left={
-    <SketchCard style={{ padding: 24 }}>
+    <SketchCard style={{ padding: space[6] }}>
       <h3 style={{ marginTop: 0 }}>Edit</h3>
       <SketchInput placeholder="Title" />
     </SketchCard>
   }
   right={
-    <SketchCard style={{ padding: 24 }}>
+    <SketchCard style={{ padding: space[6] }}>
       <h3 style={{ marginTop: 0 }}>Preview</h3>
       <p>Live preview of the form on the left.</p>
     </SketchCard>
@@ -50,12 +50,12 @@ automatically — no media queries needed.
 Pass a `ratio` tuple to give one pane more space than the other.
 
 <ComponentPreview
-  code={`import { SketchSplitLayout, SketchCard } from "blackchalk";
+  code={`import { SketchSplitLayout, SketchCard, space } from "blackchalk";
 
 <SketchSplitLayout
   ratio={[2, 1]}
-  left={<SketchCard style={{ padding: 24 }}>Wide content (2fr)</SketchCard>}
-  right={<SketchCard style={{ padding: 24 }}>Sidebar (1fr)</SketchCard>}
+  left={<SketchCard style={{ padding: space[6] }}>Wide content (2fr)</SketchCard>}
+  right={<SketchCard style={{ padding: space[6] }}>Sidebar (1fr)</SketchCard>}
 />`}
 >
   <div style={{ width: 480, maxWidth: "100%" }}>

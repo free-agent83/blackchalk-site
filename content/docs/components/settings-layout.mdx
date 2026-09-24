@@ -11,11 +11,11 @@ vertically on narrow ones. Pass any node as `nav` and put page content in
 ## Default
 
 <ComponentPreview
-  code={`import { SketchSettingsLayout, SketchCard } from "blackchalk";
+  code={`import { SketchSettingsLayout, SketchCard, space } from "blackchalk";
 
 const Nav = () => (
-  <SketchCard style={{ padding: 16 }}>
-    <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+  <SketchCard style={{ padding: space[4] }}>
+    <div style={{ display: "flex", flexDirection: "column", gap: space[2] }}>
       <strong>Profile</strong>
       <span>Account</span>
       <span>Billing</span>
@@ -24,7 +24,7 @@ const Nav = () => (
 );
 
 <SketchSettingsLayout nav={<Nav />}>
-  <SketchCard style={{ padding: 24 }}>
+  <SketchCard style={{ padding: space[6] }}>
     <h2 style={{ marginTop: 0 }}>Profile</h2>
     <p>Settings content sits to the right of the navigation column.</p>
   </SketchCard>

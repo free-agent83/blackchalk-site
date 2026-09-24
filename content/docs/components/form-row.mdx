@@ -26,9 +26,9 @@ a flex column to stack multiple rows with even spacing.
 ## With description
 
 <ComponentPreview
-  code={`import { SketchFormRow, SketchInput } from "blackchalk";
+  code={`import { SketchFormRow, SketchInput, space } from "blackchalk";
 
-<div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
+<div style={{ display: "flex", flexDirection: "column", gap: space[6] }}>
   <SketchFormRow
     label="Email"
     description="We'll never share your email."

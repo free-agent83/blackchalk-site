@@ -10,12 +10,12 @@ block-level children.
 ## Default
 
 <ComponentPreview
-  code={`import { SketchGrid, SketchCard } from "blackchalk";
+  code={`import { SketchGrid, SketchCard, space } from "blackchalk";
 
 <SketchGrid>
-  <SketchCard style={{ padding: 24, textAlign: "center" }}>Item 1</SketchCard>
-  <SketchCard style={{ padding: 24, textAlign: "center" }}>Item 2</SketchCard>
-  <SketchCard style={{ padding: 24, textAlign: "center" }}>Item 3</SketchCard>
+  <SketchCard style={{ padding: space[6], textAlign: "center" }}>Item 1</SketchCard>
+  <SketchCard style={{ padding: space[6], textAlign: "center" }}>Item 2</SketchCard>
+  <SketchCard style={{ padding: space[6], textAlign: "center" }}>Item 3</SketchCard>
 </SketchGrid>`}
 >
   <div style={{ width: 480, maxWidth: "100%" }}>
@@ -30,13 +30,13 @@ block-level children.
 ## Four columns
 
 <ComponentPreview
-  code={`import { SketchGrid, SketchCard } from "blackchalk";
+  code={`import { SketchGrid, SketchCard, space } from "blackchalk";
 
-<SketchGrid columns={4} gap={24}>
-  <SketchCard style={{ padding: 24, textAlign: "center" }}>Item 1</SketchCard>
-  <SketchCard style={{ padding: 24, textAlign: "center" }}>Item 2</SketchCard>
-  <SketchCard style={{ padding: 24, textAlign: "center" }}>Item 3</SketchCard>
-  <SketchCard style={{ padding: 24, textAlign: "center" }}>Item 4</SketchCard>
+<SketchGrid columns={4} gap={space[6]}>
+  <SketchCard style={{ padding: space[6], textAlign: "center" }}>Item 1</SketchCard>
+  <SketchCard style={{ padding: space[6], textAlign: "center" }}>Item 2</SketchCard>
+  <SketchCard style={{ padding: space[6], textAlign: "center" }}>Item 3</SketchCard>
+  <SketchCard style={{ padding: space[6], textAlign: "center" }}>Item 4</SketchCard>
 </SketchGrid>`}
 >
   <div style={{ width: 480, maxWidth: "100%" }}>

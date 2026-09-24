@@ -10,21 +10,21 @@ control width.
 ## Default
 
 <ComponentPreview
-  code={`import { SketchCardGrid } from "blackchalk";
+  code={`import { SketchCardGrid, space, typography } from "blackchalk";
 import { SketchCard } from "blackchalk";
 
 <SketchCardGrid>
-  <SketchCard style={{ padding: 24 }}>
-    <div style={{ fontWeight: 700, marginBottom: 8 }}>Metric 1</div>
-    <div style={{ fontSize: 28 }}>137</div>
+  <SketchCard style={{ padding: space[6] }}>
+    <div style={{ fontWeight: 700, marginBottom: space[2] }}>Metric 1</div>
+    <div style={{ fontSize: typography.size["3xl"] }}>137</div>
   </SketchCard>
-  <SketchCard style={{ padding: 24 }}>
-    <div style={{ fontWeight: 700, marginBottom: 8 }}>Metric 2</div>
-    <div style={{ fontSize: 28 }}>274</div>
+  <SketchCard style={{ padding: space[6] }}>
+    <div style={{ fontWeight: 700, marginBottom: space[2] }}>Metric 2</div>
+    <div style={{ fontSize: typography.size["3xl"] }}>274</div>
   </SketchCard>
-  <SketchCard style={{ padding: 24 }}>
-    <div style={{ fontWeight: 700, marginBottom: 8 }}>Metric 3</div>
-    <div style={{ fontSize: 28 }}>411</div>
+  <SketchCard style={{ padding: space[6] }}>
+    <div style={{ fontWeight: 700, marginBottom: space[2] }}>Metric 3</div>
+    <div style={{ fontSize: typography.size["3xl"] }}>411</div>
   </SketchCard>
 </SketchCardGrid>`}
 >

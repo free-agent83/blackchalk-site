@@ -9,9 +9,9 @@ All drawing options (fill, stroke, roughness) are configurable via props.
 ## Shapes
 
 <ComponentPreview
-  code={`import { SketchShape } from "blackchalk";
+  code={`import { SketchShape, space } from "blackchalk";
 
-<div style={{ display: "flex", gap: 24, alignItems: "flex-end" }}>
+<div style={{ display: "flex", gap: space[6], alignItems: "flex-end" }}>
   <SketchShape shape="circle" size={48} />
   <SketchShape shape="triangle" size={48} />
   <SketchShape shape="rectangle" size={48} />

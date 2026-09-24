@@ -9,11 +9,11 @@ container — give the parent an explicit height so the texture has room to show
 ## Default
 
 <ComponentPreview
-  code={`import { SketchPaper } from "blackchalk";
+  code={`import { SketchPaper, space } from "blackchalk";
 
 <div style={{ width: 480, height: 320 }}>
   <SketchPaper>
-    <div style={{ padding: 24 }}>
+    <div style={{ padding: space[6] }}>
       <h3 style={{ marginTop: 0 }}>Dotted-grid paper</h3>
       <p>Content sits on top of the hand-drawn paper texture.</p>
     </div>

@@ -9,16 +9,16 @@ adding bottom breathing room (`paddingBottom: 80`) beneath the content.
 ## Default
 
 <ComponentPreview
-  code={`import { SketchPageLayout } from "blackchalk";
+  code={`import { SketchPageLayout, space, colors } from "blackchalk";
 
 <SketchPageLayout
   header={
-    <div style={{ padding: 24, borderBottom: "1px solid var(--sketch-border)" }}>
+    <div style={{ padding: space[6], borderBottom: \`1px solid \${colors.border}\` }}>
       <h1 style={{ margin: 0 }}>Dashboard</h1>
     </div>
   }
 >
-  <div style={{ padding: 24 }}>
+  <div style={{ padding: space[6] }}>
     <p>Page body content sits below the header with bottom breathing room.</p>
   </div>
 </SketchPageLayout>`}

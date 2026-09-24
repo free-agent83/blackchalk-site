@@ -29,7 +29,9 @@ gap and an optional width cap — useful for action rows like Cancel / Save pair
 Pass `maxWidth` to constrain the group to a fixed pixel width.
 
 <ComponentPreview
-  code={`<SketchButtonGroup maxWidth={240} gap={4}>
+  code={`import { space } from "blackchalk";
+
+<SketchButtonGroup maxWidth={240} gap={space[1]}>
   <SketchButton>One</SketchButton>
   <SketchButton>Two</SketchButton>
   <SketchButton>Three</SketchButton>

@@ -10,13 +10,13 @@ block above any children you place inside.
 ## Default
 
 <ComponentPreview
-  code={`import { SketchSection, SketchCard } from "blackchalk";
+  code={`import { SketchSection, SketchCard, space } from "blackchalk";
 
 <SketchSection
   title="Notifications"
   description="Choose how you want to be notified."
 >
-  <SketchCard style={{ padding: 24 }}>Section body content.</SketchCard>
+  <SketchCard style={{ padding: space[6] }}>Section body content.</SketchCard>
 </SketchSection>`}
 >
   <div style={{ width: 480, maxWidth: "100%" }}>
@@ -32,10 +32,10 @@ block above any children you place inside.
 ## Title only
 
 <ComponentPreview
-  code={`import { SketchSection, SketchCard } from "blackchalk";
+  code={`import { SketchSection, SketchCard, space } from "blackchalk";
 
 <SketchSection title="Danger zone">
-  <SketchCard style={{ padding: 24 }}>Delete this workspace.</SketchCard>
+  <SketchCard style={{ padding: space[6] }}>Delete this workspace.</SketchCard>
 </SketchSection>`}
 >
   <div style={{ width: 480, maxWidth: "100%" }}>

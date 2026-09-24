@@ -10,13 +10,13 @@ edges to hint at more items, and clicking any scroll item snaps it to center.
 ## Default
 
 <ComponentPreview
-  code={`import { SketchScrollRow, SketchCard } from "blackchalk";
+  code={`import { SketchScrollRow, SketchCard, space } from "blackchalk";
 
 <div style={{ maxWidth: 360 }}>
   <SketchScrollRow>
     {Array.from({ length: 12 }).map((_, i) => (
-      <div key={i} style={{ marginRight: 12 }}>
-        <SketchCard style={{ width: 120, padding: 24, textAlign: "center" }}>
+      <div key={i} style={{ marginRight: space[3] }}>
+        <SketchCard style={{ width: 120, padding: space[6], textAlign: "center" }}>
           Card {i + 1}
         </SketchCard>
       </div>
