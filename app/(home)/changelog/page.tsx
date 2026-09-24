@@ -18,6 +18,32 @@ type Release = {
  */
 const RELEASES: Release[] = [
   {
+    version: "0.5.0",
+    date: "September 2026",
+    summary: "Built for agents: the rules ship in the package, and every value is a token.",
+    changes: [
+      "AGENTS.md, CATALOG.md and a Claude Code skill ship inside the npm package",
+      "New roughness, spacing and type-scale tokens; every component draws from them",
+      "Components are marked as client modules, so Next.js Server Component pages can render them",
+      "New blackchalk/tokens entry: tokens and theme maths with no React, for server code",
+      "Themes derive the same colours as the stylesheet (muted text now meets WCAG AA through the provider too)",
+      "SketchCardGrid reaches its column count; metric tile sparklines no longer run into the value",
+    ],
+  },
+  {
+    version: "0.4.0",
+    date: "September 2026",
+    summary: "Embeddable anywhere, including inside a shadow root.",
+    changes: [
+      "Modals, dialogs and drawers take an optional container, or one set once with SketchPortalProvider",
+      "blackchalk/styles.host.css: the tokens resolve inside a shadow root as well as the document",
+      "lockScroll opt-out on SketchModal and SketchDrawer",
+      "blackchalk/static: the same components with no animation runtime, about 40 KB gzipped lighter for a typical import",
+      "New SketchSpinViewer, a frame-scrub 360 viewer",
+      "SketchScrollRow full-bleed edge-to-edge mode",
+    ],
+  },
+  {
     version: "0.3.0",
     date: "July 2026",
     summary: "Accessibility overhaul — the library is now axe-clean.",

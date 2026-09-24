@@ -1,0 +1,60 @@
+---
+title: Building with agents
+description: How blackchalk tells an AI coding agent what to use, so lo-fi screens come out the same way every time.
+---
+
+A component library an agent cannot read gets rebuilt from scratch on every prompt. blackchalk
+ships its rules inside the npm package, so an agent working in a project finds them at the
+installed version, beside the code they describe.
+
+## What ships in the package
+
+| File | What it holds |
+|---|---|
+| `node_modules/blackchalk/AGENTS.md` | Setup and the six rules: monochrome only, tokens never raw values, compose from the catalogue, build pages from the layout patterns, drawn focus, components that work uncontrolled |
+| `node_modules/blackchalk/CATALOG.md` | All 85 components grouped by purpose, each with what it is for, what it is not for and the neighbour to use instead |
+| `node_modules/blackchalk/skills/blackchalk/SKILL.md` | A Claude Code skill that loads the above whenever a task builds UI with blackchalk |
+| `node_modules/blackchalk/dist/index.d.ts` | Every prop, with JSDoc |
+
+Both markdown files are checked when the package is built: the catalogue fails the build if it
+misses an exported component or names one that no longer exists.
+
+## Set up a project
+
+Point the project's own agent instructions at the package. In `AGENTS.md` or `CLAUDE.md`:
+
+```md
+UI is built with blackchalk. Before writing any UI, read
+node_modules/blackchalk/AGENTS.md and node_modules/blackchalk/CATALOG.md.
+```
+
+For Claude Code, copy the skill into the project:
+
+```bash
+mkdir -p .claude/skills
+cp -r node_modules/blackchalk/skills/blackchalk .claude/skills/
+```
+
+The [starter](https://github.com/free-agent83/blackchalk-starter) is a Next.js app with all of
+this already in place.
+
+## Tokens
+
+Every value a component draws with is an exported token, and the rules tell an agent to use them
+for anything it writes around the components.
+
+| Token | Decides |
+|---|---|
+| `colors` | ink, muted text, borders, background, overlay |
+| `fills` | the five solid fill strengths |
+| `strokes` | rough.js stroke width |
+| `roughness` | how far a drawn line wanders: fine, line, surface, interactive, halo, wash, loose |
+| `space` | padding, margin and gap on a 4px scale (`space[3]` is 12px) |
+| `typography` | the font and a seven-step type scale (`typography.size.sm`) |
+
+They are exported from `blackchalk`, and from `blackchalk/tokens` without React for server code.
+
+## For tools that read the web
+
+[`/llms.txt`](/llms.txt) lists every docs page with a one-line summary, for agents that read a
+site rather than a package.

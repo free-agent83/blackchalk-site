@@ -29,10 +29,19 @@ export function Example() {
 }
 ```
 
-## Next.js (App Router) note
+## Next.js (App Router)
 
-blackchalk components draw their strokes on the client (rough.js + `ResizeObserver`),
-so render them inside a Client Component — add `"use client"` at the top of the file
-that imports blackchalk components, or wrap them in one.
+From 0.5.0, blackchalk's components are marked as client modules, so a Server Component
+page can import and render them directly. Interactive components work without handlers
+passed in, so a server page needs no `"use client"` of its own unless it adds state.
+
+Server code that needs tokens or theme maths, without React, imports them from
+`blackchalk/tokens`:
+
+```ts
+import { space, typography, themeToCss, darkTheme } from "blackchalk/tokens";
+```
+
+On 0.4.0 and earlier, render blackchalk inside a Client Component instead.
 
 See [Theming](/docs/theming) to switch between light and dark.

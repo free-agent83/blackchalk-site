@@ -8,19 +8,19 @@ const FEATURES = [
     body: "A single-hue ramp drives the whole system. Flip the provider for instant light or dark.",
   },
   {
-    title: "SSR-friendly",
-    body: "No runtime CSS-in-JS. Ships a single stylesheet and renders cleanly on the server.",
+    title: "Server-ready",
+    body: "No runtime CSS-in-JS and a single stylesheet. Components render straight from a Next.js Server Component page.",
   },
   {
     title: "Accessible primitives",
     body: "Buttons are real buttons, inputs are real inputs. The sketch is paint over solid semantics.",
   },
   {
-    title: "Tokens included",
-    body: "Colors, fills, strokes and typography are exported tokens you can build your own components from.",
+    title: "Built for agents",
+    body: "The rules, a component catalogue and a Claude Code skill ship inside the package, and every value is an exported token, so an agent builds from the system instead of redrawing it.",
   },
   {
-    title: "~70 components",
+    title: "85 components",
     body: "Primitives, composed widgets, charts, layout and e-commerce patterns — not just a button kit.",
   },
 ];

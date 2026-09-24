@@ -1,4 +1,10 @@
 {
   "title": "Docs",
-  "pages": ["index", "installation", "theming", "components"]
+  "pages": [
+    "index",
+    "installation",
+    "agents",
+    "theming",
+    "components"
+  ]
 }
