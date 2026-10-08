@@ -20,7 +20,7 @@ const FEATURES = [
     body: "The rules, a component catalogue and a Claude Code skill ship inside the package, and every value is an exported token, so an agent builds from the system instead of redrawing it.",
   },
   {
-    title: "85 components",
+    title: "88 components",
     body: "Primitives, composed widgets, charts, layout and e-commerce patterns — not just a button kit.",
   },
 ];

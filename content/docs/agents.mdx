@@ -11,13 +11,24 @@ installed version, beside the code they describe.
 
 | File | What it holds |
 |---|---|
-| `node_modules/blackchalk/AGENTS.md` | Setup and the six rules: monochrome only, tokens never raw values, compose from the catalogue, build pages from the layout patterns, drawn focus, components that work uncontrolled |
-| `node_modules/blackchalk/CATALOG.md` | All 85 components grouped by purpose, each with what it is for, what it is not for and the neighbour to use instead |
+| `node_modules/blackchalk/AGENTS.md` | Setup, where the line sits between the library and the page, and the six rules: monochrome only, tokens never raw values, components for the common 80% and draw the rest, build pages from the layout patterns, drawn focus, components that work uncontrolled |
+| `node_modules/blackchalk/CATALOG.md` | All 88 components grouped by purpose, each with what it is for, what it is not for and the neighbour to use instead |
 | `node_modules/blackchalk/skills/blackchalk/SKILL.md` | A Claude Code skill that loads the above whenever a task builds UI with blackchalk |
 | `node_modules/blackchalk/dist/index.d.ts` | Every prop, with JSDoc |
 
 Both markdown files are checked when the package is built: the catalogue fails the build if it
 misses an exported component or names one that no longer exists.
+
+## Where the line sits
+
+blackchalk owns the language and the controls: the tokens, the text styles, the drawn line, and
+every control with behaviour or accessibility to get right, plus the layout patterns. It does not
+try to hold every larger piece a screen might need. For a hero, a pricing block or a browser
+window, the rules tell an agent to build it in the page from
+[`SketchOutline`](/docs/components/outline) (the system's line around anything) and
+[`SketchText`](/docs/components/text) (the system's type), rather than leave it out or draw it
+some other way. A piece that keeps being built by hand becomes a component:
+[`SketchPhoneFrame`](/docs/components/phone-frame) arrived that way.
 
 ## Set up a project
 
@@ -48,9 +59,9 @@ for anything it writes around the components.
 | `colors` | ink, muted text, borders, background, overlay |
 | `fills` | the five solid fill strengths |
 | `strokes` | rough.js stroke width |
-| `roughness` | how far a drawn line wanders: fine, line, surface, interactive, halo, wash, loose |
+| `roughness` | how far a drawn line wanders: fine, line, surface, interactive, halo, wash, loose; a theme's `roughness` scales them all |
 | `space` | padding, margin and gap on a 4px scale (`space[3]` is 12px) |
-| `typography` | the font and a seven-step type scale (`typography.size.sm`) |
+| `typography` | the hand font and a running-text font, an eleven-step type scale in Caveat's real sizes (`typography.size.md` is 24px), line heights and letter spacing |
 
 They are exported from `blackchalk`, and from `blackchalk/tokens` without React for server code.
 

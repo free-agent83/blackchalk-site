@@ -3,8 +3,8 @@ title: Grid
 description: SketchGrid — a responsive hand-drawn grid layout.
 ---
 
-`SketchGrid` arranges children into a responsive CSS grid that collapses columns
-on narrow screens without media queries. Pair it with `SketchCard` or any other
+`SketchGrid` arranges children into a responsive CSS grid of up to `columns` columns at any
+width, dropping to fewer on narrow screens without media queries. Pair it with `SketchCard` or any other
 block-level children.
 
 ## Default
@@ -56,7 +56,7 @@ block-level children.
 | `children`    | `ReactNode` | —                            |
 | `columns`     | `number`    | `3`                          |
 | `gap`         | `number`    | `16`                         |
-| `minColWidth` | `number`    | `Math.max(120, 880/columns)` |
+| `minColWidth` | `number`    | `Math.max(120, 880/columns)`: the narrowest a column gets before the grid drops one |
 
 See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/layout-sketchgrid--default),
 or read the [source](https://github.com/free-agent83/blackchalk/blob/main/src/layout/SketchGrid.tsx).

@@ -1,0 +1,62 @@
+---
+title: Outline
+description: SketchOutline — the drawn line around any content, for building what the catalogue doesn't have.
+---
+
+`SketchOutline` draws the system's hand-drawn line around any content, as a rectangle, a rounded
+rectangle, a pill or a circle. It is the primitive for building, in the page, the pieces the
+catalogue does not hold: a browser window, a hero block, a pricing panel. It lays out its children
+like any other box, so pass layout and padding through `style`.
+
+## Shapes
+
+<ComponentPreview
+  code={`import { SketchOutline, SketchText, space } from "blackchalk";
+
+<div style={{ display: "flex", flexWrap: "wrap", gap: space[6], alignItems: "center" }}>
+  <SketchOutline style={{ padding: space[5] }}><SketchText>rect</SketchText></SketchOutline>
+  <SketchOutline shape="rounded" style={{ padding: space[5] }}><SketchText>rounded</SketchText></SketchOutline>
+  <SketchOutline shape="pill" style={{ padding: \`\${space[2]} \${space[5]}\` }}><SketchText>pill</SketchText></SketchOutline>
+  <SketchOutline shape="circle" style={{ width: 96, height: 96, display: "grid", placeItems: "center" }}>
+    <SketchText>circle</SketchText>
+  </SketchOutline>
+</div>`}
+>
+  <div style={{ display: "flex", flexWrap: "wrap", gap: 24, alignItems: "center" }}>
+    <SketchOutline style={{ padding: 20 }}><SketchText>rect</SketchText></SketchOutline>
+    <SketchOutline shape="rounded" style={{ padding: 20 }}><SketchText>rounded</SketchText></SketchOutline>
+    <SketchOutline shape="pill" style={{ padding: "8px 20px" }}><SketchText>pill</SketchText></SketchOutline>
+    <SketchOutline shape="circle" style={{ width: 96, height: 96, display: "grid", placeItems: "center" }}>
+      <SketchText>circle</SketchText>
+    </SketchOutline>
+  </div>
+</ComponentPreview>
+
+## Dashed, filled and faint
+
+<ComponentPreview
+  code={`<SketchOutline dashed shape="rounded">Coming soon</SketchOutline>
+<SketchOutline fill={fills.ghost} weight="interactive">Recommended</SketchOutline>
+<SketchOutline tone="faint">A quiet frame</SketchOutline>`}
+>
+  <div style={{ display: "flex", flexWrap: "wrap", gap: 24 }}>
+    <SketchOutline dashed shape="rounded" style={{ padding: 20 }}><SketchText variant="heading" as="div">Coming soon</SketchText></SketchOutline>
+    <SketchOutline weight="interactive" style={{ padding: 20 }}><SketchText variant="heading" as="div">Recommended</SketchText></SketchOutline>
+    <SketchOutline tone="faint" style={{ padding: 20 }}><SketchText variant="heading" as="div">A quiet frame</SketchText></SketchOutline>
+  </div>
+</ComponentPreview>
+
+## Props
+
+| Prop     | Type                                         | Default     |
+| -------- | -------------------------------------------- | ----------- |
+| `shape`  | `"rect" \| "rounded" \| "pill" \| "circle"`  | `"rect"`    |
+| `radius` | `number` (px, for `"rounded"`)               | `24`        |
+| `fill`   | a `fills` token                              | —           |
+| `dashed` | `boolean`                                    | `false`     |
+| `weight` | `"surface" \| "interactive"`                 | `"surface"` |
+| `tone`   | `"ink" \| "muted" \| "faint"`                | `"ink"`     |
+| `as`     | an element type                              | `"div"`     |
+
+See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/primitives-sketchoutline--shapes),
+or read the [source](https://github.com/free-agent83/blackchalk/blob/main/src/primitives/SketchOutline.tsx).

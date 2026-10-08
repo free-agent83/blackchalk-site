@@ -19,10 +19,18 @@ type Release = {
 const RELEASES: Release[] = [
   {
     version: "0.5.0",
-    date: "September 2026",
+    date: "October 2026",
     summary: "Built for agents: the rules ship in the package, and every value is a token.",
     changes: [
       "AGENTS.md, CATALOG.md and a Claude Code skill ship inside the npm package",
+      "Components for the common 80%, draw the rest: the rules now say to build a missing piece from SketchOutline and SketchText instead of leaving it out",
+      "New SketchText: eight named text styles, from display headline to hand-written note",
+      "New SketchOutline: the drawn line around any content, as a rectangle, rounded rectangle, pill or circle",
+      "New SketchPhoneFrame: a phone drawn around its children; drawers and modals opened inside stay inside it",
+      "The type scale is in Caveat's real sizes (body 24px, up to a 92px hero), with no size-adjust behind it. A host that sets its own font may need to retune --sketch-text-*",
+      "A theme's roughness setting calms or loosens every drawn line at once",
+      "An optional second font for running text, --sketch-font-body",
+      "SketchGrid and SketchProductGrid never exceed their column count on wide screens",
       "New roughness, spacing and type-scale tokens; every component draws from them",
       "Components are marked as client modules, so Next.js Server Component pages can render them",
       "New blackchalk/tokens entry: tokens and theme maths with no React, for server code",

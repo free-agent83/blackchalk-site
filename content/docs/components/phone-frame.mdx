@@ -1,0 +1,39 @@
+---
+title: Phone Frame
+description: SketchPhoneFrame — a phone drawn around its children, with overlays that stay inside it.
+---
+
+`SketchPhoneFrame` draws a phone around its children: a rounded body, a rounded screen and a
+notch, for showing a phone screen inside a page. Drawers, modals and dialogs opened inside it
+portal into the phone's screen, so a bottom sheet slides up the phone rather than the page. Pass
+them `lockScroll={false}` to leave the page scrollable while one is open.
+
+## Default
+
+<ComponentPreview
+  code={`import { SketchPhoneFrame, SketchText } from "blackchalk";
+
+<SketchPhoneFrame width={320} height="auto" aria-label="Phone">
+  <SketchText variant="heading">You're on the list.</SketchText>
+  <SketchText>We'll be in touch personally, by email or phone.</SketchText>
+</SketchPhoneFrame>`}
+>
+  <SketchPhoneFrame width={320} height="auto" aria-label="Phone">
+    <SketchText variant="heading" as="div">You're on the list.</SketchText>
+    <SketchText>We'll be in touch personally, by email or phone.</SketchText>
+  </SketchPhoneFrame>
+</ComponentPreview>
+
+## Props
+
+| Prop         | Type                 | Default                     |
+| ------------ | -------------------- | --------------------------- |
+| `width`      | `number` (screen px) | `390`                       |
+| `height`     | `number \| "auto"`   | `844`                       |
+| `notch`      | `boolean`            | `true`                      |
+| `scrollable` | `boolean`            | `true` for a fixed height   |
+| `padding`    | a `space` token      | `space[4]`                  |
+| `aria-label` | `string`             | — (the frame is visual only without it) |
+
+See a bottom sheet opening inside the phone in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/layout-sketchphoneframe--with-bottom-sheet),
+or read the [source](https://github.com/free-agent83/blackchalk/blob/main/src/layout/SketchPhoneFrame.tsx).

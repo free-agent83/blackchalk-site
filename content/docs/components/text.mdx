@@ -1,0 +1,61 @@
+---
+title: Text
+description: SketchText — text in one of eight named styles, so hierarchy is decided once.
+---
+
+`SketchText` sets text in one of eight named styles, so every page shares one hierarchy instead
+of picking font sizes itself. Display, title and heading are bold in the hand font; lead, body,
+label and caption use the running-text font (`--sketch-font-body`, which falls back to the hand
+font); note is a muted hand-written aside for wireframe annotations.
+
+## Styles
+
+<ComponentPreview
+  code={`import { SketchText, space } from "blackchalk";
+
+<div style={{ display: "grid", gap: space[3] }}>
+  <SketchText variant="label">For jewellers on WooCommerce</SketchText>
+  <SketchText variant="display">Your diamond search, in plain English</SketchText>
+  <SketchText variant="title">Three picks, not three hundred rows</SketchText>
+  <SketchText variant="heading">Best value</SketchText>
+  <SketchText variant="lead">Shoppers say what they want. The page answers.</SketchText>
+  <SketchText variant="body">Every pick names its reason.</SketchText>
+  <SketchText variant="caption">From £199 a month, plus a one-off setup.</SketchText>
+  <SketchText variant="note">the button stays pinned once the hero scrolls away</SketchText>
+</div>`}
+>
+  <div style={{ display: "grid", gap: 12 }}>
+    <SketchText variant="label">For jewellers on WooCommerce</SketchText>
+    <SketchText variant="display" as="div">Your diamond search, in plain English</SketchText>
+    <SketchText variant="title" as="div">Three picks, not three hundred rows</SketchText>
+    <SketchText variant="heading" as="div">Best value</SketchText>
+    <SketchText variant="lead">Shoppers say what they want. The page answers.</SketchText>
+    <SketchText variant="body">Every pick names its reason.</SketchText>
+    <SketchText variant="caption">From £199 a month, plus a one-off setup.</SketchText>
+    <SketchText variant="note">the button stays pinned once the hero scrolls away</SketchText>
+  </div>
+</ComponentPreview>
+
+## A bigger headline on a wide screen
+
+Each style has a default size on the type scale; `size` moves it along the scale. A hero headline
+is `display` at its default on a phone and `"6xl"` (92px) on a desktop.
+
+<ComponentPreview
+  code={`<SketchText variant="display" size="6xl">Brought to life</SketchText>`}
+>
+  <SketchText variant="display" size="6xl" as="div">Brought to life</SketchText>
+</ComponentPreview>
+
+## Props
+
+| Prop      | Type                                                                                       | Default            |
+| --------- | ------------------------------------------------------------------------------------------ | ------------------ |
+| `variant` | `"display" \| "title" \| "heading" \| "lead" \| "body" \| "label" \| "caption" \| "note"`  | `"body"`           |
+| `size`    | a `typography.size` key, `"2xs"` to `"6xl"`                                                | the style's own    |
+| `as`      | an element type                                                                            | `h1` / `h2` / `h3` for the headline styles, otherwise `p` |
+| `align`   | `"start" \| "center" \| "end"`                                                             | —                  |
+| `muted`   | `boolean`                                                                                  | `true` for label, caption and note |
+
+See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/primitives-sketchtext--all-styles),
+or read the [source](https://github.com/free-agent83/blackchalk/blob/main/src/primitives/SketchText.tsx).
