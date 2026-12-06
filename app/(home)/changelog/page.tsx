@@ -18,6 +18,22 @@ type Release = {
  */
 const RELEASES: Release[] = [
   {
+    version: "0.6.0",
+    date: "December 2026",
+    summary: "Every component behaves like the element it renders, so blackchalk can carry a real product's screens.",
+    changes: [
+      "The component contract (docs/contract.md, shipped in the package): every component forwards its ref, passes native props through and shows its state as data-* attributes",
+      "One naming scheme for values: value/defaultValue/onValueChange, checked/onCheckedChange, open/onOpenChange. Text fields are native: onChange receives the event",
+      "Breaking: SketchInput, SketchTextarea and SketchSearchInput pass the event to onChange; use onValueChange for the string. Other renamed props still work and warn once",
+      "Forms work with react-hook-form register(); SketchButton defaults to type=\"button\" and gains loading, start/end icons and as=\"a\"",
+      "Sizes sm, md and lg on every boxed control, and data-density=\"compact\" for dense desktop screens",
+      "Menus, popovers, selects, dialogs and drawers handle focus, keys, dismissal and collision-aware positioning",
+      "New SketchPopover, the SketchDropdownMenu family with submenus, SketchDateField and SketchDateRangeField, multi-select SketchCombobox, a toast() queue, a generic SketchTable, card and dialog parts, chart legends and a collapsible app-shell sidebar",
+      "Every drawn line is seeded, so components and charts hold still across re-renders and resizes",
+      "Storybook 11, behaviour tests for every component, and CI running the checks and an axe sweep in light and dark",
+    ],
+  },
+  {
     version: "0.5.0",
     date: "October 2026",
     summary: "Built for agents: the rules ship in the package, and every value is a token.",
