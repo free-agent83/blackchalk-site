@@ -21,7 +21,7 @@ const FEATURES = [
   },
   {
     title: "88 components",
-    body: "Primitives, composed widgets, charts, layout and e-commerce patterns — not just a button kit.",
+    body: "Primitives, composed widgets, charts and layout patterns — not just a button kit.",
   },
 ];
 
