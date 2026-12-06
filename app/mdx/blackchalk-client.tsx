@@ -201,7 +201,7 @@ export function IconGallery() {
         <div style={{ maxWidth: 240, width: "100%" }}>
           <SketchInput
             value={query}
-            onChange={setQuery}
+            onValueChange={setQuery}
             placeholder="Search icons…"
           />
         </div>

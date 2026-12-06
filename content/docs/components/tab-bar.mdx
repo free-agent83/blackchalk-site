@@ -4,8 +4,9 @@ description: SketchTabBar — a hand-drawn mobile bottom-tab navigation bar.
 ---
 
 `SketchTabBar` renders evenly spaced icon + label tabs with a sketched top divider.
-It manages its own active state when used without `onChange`, so it responds to
-clicks in a static sketch, and becomes fully controlled when you supply `onChange`.
+It manages its own active state when used without `value`, so it responds to
+clicks in a static sketch, and becomes fully controlled when you supply `value` and `onValueChange`.
+An item's value is its `value`, or its index as a string.
 
 ## Default
 
@@ -21,10 +22,10 @@ const items = [
 ];
 
 export function Demo() {
-  const [active, setActive] = useState(0);
+  const [active, setActive] = useState("0");
   return (
     <div style={{ width: 360, margin: "0 auto" }}>
-      <SketchTabBar items={items} activeIndex={active} onChange={setActive} />
+      <SketchTabBar items={items} value={active} onValueChange={setActive} />
     </div>
   );
 }`}
@@ -37,7 +38,7 @@ export function Demo() {
         { icon: "bell",   label: "Alerts"  },
         { icon: "user",   label: "Profile" },
       ]}
-      activeIndex={0}
+      defaultValue="0"
     />
   </div>
 </ComponentPreview>
@@ -47,8 +48,9 @@ export function Demo() {
 | Prop          | Type                                   | Default |
 | ------------- | -------------------------------------- | ------- |
 | `items`       | `{ icon: IconName, label: string }[]`  | —       |
-| `activeIndex` | `number`                               | `0`     |
-| `onChange`    | `(index: number) => void`              | —       |
+| `value`       | `string`                               | —       |
+| `defaultValue` | `string`                              | `"0"`   |
+| `onValueChange` | `(value: string) => void`            | —       |
 | `style`       | `CSSProperties`                        | —       |
 
 See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/composed-sketchtabbar--default),

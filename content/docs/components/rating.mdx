@@ -5,16 +5,16 @@ description: SketchRating — a hand-drawn five-star rating widget.
 
 `SketchRating` draws five rough.js stars filled to reflect a numeric rating. It
 works as a read-only display or an interactive picker — clicking a star updates
-the value and fires `onChange`.
+the value and fires `onValueChange`.
 
 ## Default
 
 <ComponentPreview
   code={`import { SketchRating } from "blackchalk";
 
-<SketchRating rating={4} />`}
+<SketchRating value={4} />`}
 >
-  <SketchRating rating={4} />
+  <SketchRating value={4} />
 </ComponentPreview>
 
 ## Interactive
@@ -22,18 +22,19 @@ the value and fires `onChange`.
 <ComponentPreview
   code={`import { SketchRating } from "blackchalk";
 
-<SketchRating rating={3.5} size={32} onChange={(r) => console.log(r)} />`}
+<SketchRating value={3.5} size={32} onValueChange={(r) => console.log(r)} />`}
 >
-  <SketchRating rating={3.5} size={32} />
+  <SketchRating value={3.5} size={32} />
 </ComponentPreview>
 
 ## Props
 
 | Prop       | Type                      | Default |
 | ---------- | ------------------------- | ------- |
-| `rating`   | `number`                  | `0`     |
+| `value`    | `number`                  | —       |
+| `defaultValue` | `number`              | `0`     |
 | `size`     | `number`                  | `20`    |
-| `onChange` | `(rating: number) => void` | —      |
+| `onValueChange` | `(value: number) => void` | —      |
 | `readOnly` | `boolean`                 | —       |
 
 See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/ecommerce-sketchrating--default),

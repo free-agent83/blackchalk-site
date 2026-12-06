@@ -5,7 +5,7 @@ description: SketchSortSelect — a hand-drawn sort-order picker for product lis
 
 `SketchSortSelect` pairs a "Sort by:" label with a `SketchSelect` dropdown to let
 shoppers re-order a product grid. Pass an `options` array, a `selected` value, and
-an `onChange` handler to wire it up.
+an `onValueChange` handler to wire it up.
 
 ## Default
 
@@ -26,8 +26,8 @@ export default function Example() {
   return (
     <SketchSortSelect
       options={options}
-      selected={selected}
-      onChange={setSelected}
+      value={selected}
+      onValueChange={setSelected}
     />
   );
 }`}
@@ -40,7 +40,7 @@ export default function Example() {
       { value: "newest",     label: "Newest" },
       { value: "rating",     label: "Top Rated" },
     ]}
-    selected="featured"
+    defaultValue="featured"
   />
 </ComponentPreview>
 
@@ -49,8 +49,9 @@ export default function Example() {
 | Prop       | Type                                    | Default |
 | ---------- | --------------------------------------- | ------- |
 | `options`  | `{ value: string, label: string }[]`    | —       |
-| `selected` | `string`                                | —       |
-| `onChange` | `(value: string) => void`               | —       |
+| `value`    | `string`                                | —       |
+| `defaultValue` | `string`                            | —       |
+| `onValueChange` | `(value: string) => void`          | —       |
 
 See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/ecommerce-sketchsortselect--default),
 or read the [source](https://github.com/free-agent83/blackchalk/blob/main/src/ecommerce/SketchSortSelect.tsx).

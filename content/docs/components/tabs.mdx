@@ -4,8 +4,8 @@ description: SketchTabs — hand-drawn tabbed panels.
 ---
 
 `SketchTabs` renders a row of sketched tabs with the active panel below. It manages
-its own selection when uncontrolled, or you can drive it with `activeIndex` +
-`onChange`.
+its own selection when uncontrolled, or you can drive it with `value` +
+`onValueChange` (a tab's `value`, or its index as a string).
 
 ## Default
 
@@ -36,8 +36,9 @@ its own selection when uncontrolled, or you can drive it with `activeIndex` +
 | Prop          | Type                                  | Default |
 | ------------- | ------------------------------------- | ------- |
 | `tabs`        | `{ label: string, content: ReactNode }[]` | —   |
-| `activeIndex` | `number`                              | —       |
-| `onChange`    | `(index: number) => void`             | —       |
+| `value`       | `string`                              | —       |
+| `defaultValue` | `string`                             | `"0"`   |
+| `onValueChange` | `(value: string) => void`           | —       |
 
 See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/composed-sketchtabs--default),
 or read the [source](https://github.com/free-agent83/blackchalk/blob/main/src/composed/SketchTabs.tsx).

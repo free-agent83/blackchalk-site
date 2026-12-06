@@ -25,7 +25,7 @@ import { useState } from "react";
 
 export function Demo() {
   const [on, setOn] = useState(false);
-  return <SketchToggle checked={on} onChange={setOn} label="Dark mode" />;
+  return <SketchToggle checked={on} onCheckedChange={setOn} label="Dark mode" />;
 }`}
 >
   <SketchToggle checked={false} label="Dark mode" />

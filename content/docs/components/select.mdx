@@ -5,7 +5,7 @@ description: SketchSelect — a hand-drawn dropdown select with a rough.js trigg
 
 `SketchSelect` renders a rough.js bordered trigger that opens an animated dropdown
 panel — a sketchy alternative to a native `<select>`. Pass `options` and an optional
-`selected` value; wire `onChange` to make it controlled.
+`value`; wire `onValueChange` to make it controlled.
 
 ## Default
 
@@ -20,7 +20,7 @@ const options = [
 ];
 
 <div style={{ width: 240 }}>
-  <SketchSelect options={options} selected="apple" />
+  <SketchSelect options={options} value="apple" />
 </div>`}
 >
   <div style={{ width: 240 }}>
@@ -31,7 +31,7 @@ const options = [
         { value: "cherry", label: "Cherry" },
         { value: "date",   label: "Date"   },
       ]}
-      selected="apple"
+      value="apple"
     />
   </div>
 </ComponentPreview>
@@ -40,7 +40,7 @@ const options = [
 
 <ComponentPreview
   code={`<div style={{ width: 240 }}>
-  <SketchSelect options={options} selected="banana" disabled />
+  <SketchSelect options={options} value="banana" disabled />
 </div>`}
 >
   <div style={{ width: 240 }}>
@@ -51,7 +51,7 @@ const options = [
         { value: "cherry", label: "Cherry" },
         { value: "date",   label: "Date"   },
       ]}
-      selected="banana"
+      value="banana"
       disabled
     />
   </div>
@@ -62,8 +62,9 @@ const options = [
 | Prop        | Type                                    | Default |
 | ----------- | --------------------------------------- | ------- |
 | `options`   | `{ value: string; label: string }[]`    | —       |
-| `selected`  | `string`                                | —       |
-| `onChange`  | `(value: string) => void`               | —       |
+| `value`     | `string`                                | —       |
+| `defaultValue` | `string`                             | —       |
+| `onValueChange` | `(value: string) => void`               | —       |
 | `disabled`  | `boolean`                               | —       |
 | `className` | `string`                                | —       |
 | `style`     | `CSSProperties`                         | —       |

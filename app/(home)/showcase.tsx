@@ -54,7 +54,7 @@ export function Showcase() {
                 <div style={{ display: "flex", gap: 24 }}>
                   <SketchSearchInput placeholder="Search components…" style={{ flex: 1 }} />
                   <SketchSelect
-                    selected="primary"
+                    defaultValue="primary"
                     options={[
                       { value: "primary", label: "Primary" },
                       { value: "secondary", label: "Secondary" },
@@ -79,7 +79,7 @@ export function Showcase() {
                   <div style={{ width: 160 }}>
                     <SketchSlider value={40} min={0} max={100} />
                   </div>
-                  <SketchRating rating={4} size={22} />
+                  <SketchRating value={4} size={22} />
                   <div style={{ display: "flex", alignItems: "center" }}>
                     {["AL", "BK", "CJ", "+2"].map((i, idx) => (
                       <div key={i} style={{ marginLeft: idx ? -8 : 0, zIndex: 10 - idx }}>

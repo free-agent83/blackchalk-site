@@ -4,7 +4,7 @@ description: SketchInput — a hand-drawn text field. Type in the preview.
 ---
 
 `SketchInput` is a real `<input>` under a rough.js border. It's uncontrolled (and so
-typeable) unless you supply both `value` and `onChange`.
+typeable) unless you supply both `value` and `onValueChange`.
 
 ## Default
 
@@ -32,4 +32,5 @@ The preview is live — click and type:
 | `placeholder` | `string`                   | —        |
 | `type`        | `string`                   | `"text"` |
 | `disabled`    | `boolean`                  | `false`  |
-| `onChange`    | `(value: string) => void`  | —        |
+| `onValueChange` | `(value: string) => void` | —      |
+| `onChange`    | `(event: ChangeEvent<HTMLInputElement>) => void` | — |

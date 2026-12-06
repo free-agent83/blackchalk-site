@@ -20,7 +20,7 @@ export default function Example() {
     <SketchIconRadioGroup
       name="layout"
       value={value}
-      onChange={setValue}
+      onValueChange={setValue}
       options={[
         { icon: <span>▦</span>, label: "Grid", value: "grid" },
         { icon: <span>≣</span>, label: "List", value: "list" },
@@ -57,7 +57,7 @@ export default function Example() {
         name="size"
         grid
         value={value}
-        onChange={setValue}
+        onValueChange={setValue}
         options={[
           { label: "XS", value: "xs" },
           { label: "S",  value: "s"  },
@@ -91,7 +91,7 @@ export default function Example() {
 | `label`    | `string`                  | —       |
 | `value`    | `string`                  | —       |
 | `checked`  | `boolean`                 | —       |
-| `onChange` | `(value: string) => void` | —       |
+| `onCheckedChange` | `(checked: boolean) => void` | — |
 
 ## Props — SketchIconRadioGroup
 
@@ -100,7 +100,7 @@ export default function Example() {
 | `name`     | `string`                                       | —       |
 | `options`  | `{ icon?: ReactNode; label: string; value: string }[]` | — |
 | `value`    | `string`                                       | —       |
-| `onChange` | `(value: string) => void`                      | —       |
+| `onValueChange` | `(value: string) => void`                 | —       |
 | `grid`     | `boolean`                                      | —       |
 
 See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/composed-sketchiconradio--single),

@@ -7,7 +7,7 @@ description: SketchRadioGroup — a set of hand-drawn radio buttons backed by na
 circle and a filled inner dot for the selected item. A visually-hidden
 `<input type="radio">` backs each option, so the group works with the keyboard and
 assistive technology without any extra wiring. It runs controlled when both `value`
-and `onChange` are supplied, or uncontrolled otherwise.
+and `onValueChange` are supplied, or uncontrolled otherwise.
 
 ## Default
 
@@ -28,7 +28,7 @@ export default function Demo() {
       name="plan"
       options={options}
       value={plan}
-      onChange={setPlan}
+      onValueChange={setPlan}
     />
   );
 }`}
@@ -53,7 +53,7 @@ Pass `orientation="horizontal"` to lay the options out in a row.
   name="plan"
   options={options}
   value={plan}
-  onChange={setPlan}
+  onValueChange={setPlan}
   orientation="horizontal"
 />`}
 >
@@ -76,7 +76,7 @@ Pass `orientation="horizontal"` to lay the options out in a row.
 | `name`        | `string`                                  | —            |
 | `options`     | `SketchRadioOption[]`                     | —            |
 | `value`       | `string`                                  | —            |
-| `onChange`    | `(value: string) => void`                 | —            |
+| `onValueChange` | `(value: string) => void`                 | —            |
 | `orientation` | `"vertical" \| "horizontal"`              | `"vertical"` |
 | `style`       | `CSSProperties`                           | —            |
 

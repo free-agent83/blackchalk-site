@@ -29,7 +29,7 @@ export default function Demo() {
       <SketchCombobox
         options={options}
         value={v}
-        onChange={setV}
+        onValueChange={setV}
         placeholder="Search fruit…"
       />
     </div>
@@ -57,7 +57,7 @@ export default function Demo() {
 | ------------- | --------------------------------------- | ----------- |
 | `options`     | `{ label: string; value: string }[]`    | —           |
 | `value`       | `string`                                | —           |
-| `onChange`    | `(value: string) => void`               | —           |
+| `onValueChange` | `(value: string) => void`             | —           |
 | `placeholder` | `string`                                | `"Search…"` |
 | `style`       | `CSSProperties`                         | —           |
 

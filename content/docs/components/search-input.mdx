@@ -5,7 +5,7 @@ description: SketchSearchInput — a hand-drawn search field with a rough.js bor
 
 `SketchSearchInput` renders a rough.js outlined text field with an embedded search
 icon. It fills the width of its container, so wrap it to control the size. It works
-uncontrolled (typeable out of the box) or fully controlled via `value` + `onChange`.
+uncontrolled (typeable out of the box) or fully controlled via `value` + `onValueChange`.
 
 ## Default
 
@@ -33,7 +33,7 @@ export function FilterExample() {
     <div style={{ width: 280 }}>
       <SketchSearchInput
         value={value}
-        onChange={setValue}
+        onValueChange={setValue}
         placeholder="Filter results"
       />
     </div>
@@ -52,7 +52,8 @@ export function FilterExample() {
 | `value`       | `string`                  | —          |
 | `placeholder` | `string`                  | `"Search…"` |
 | `disabled`    | `boolean`                 | —          |
-| `onChange`    | `(value: string) => void` | —          |
+| `onValueChange` | `(value: string) => void` | —        |
+| `onChange`    | `(event: ChangeEvent<HTMLInputElement>) => void` | — |
 | `className`   | `string`                  | —          |
 | `style`       | `CSSProperties`           | —          |
 

@@ -5,7 +5,7 @@ description: SketchDatePicker — a hand-drawn calendar month picker with sketch
 
 `SketchDatePicker` renders a self-contained calendar grid with prev/next month navigation.
 The selected day gets a rough.js fill and bold ink. It works controlled (pass `value` +
-`onChange`) or uncontrolled, and fits naturally inside a `SketchDrawer` or popover.
+`onValueChange`) or uncontrolled, and fits naturally inside a `SketchDrawer` or popover.
 
 ## Default
 
@@ -15,7 +15,7 @@ import { useState } from "react";
 
 export function Demo() {
   const [date, setDate] = useState<Date | undefined>(undefined);
-  return <SketchDatePicker value={date} onChange={setDate} />;
+  return <SketchDatePicker value={date} onValueChange={setDate} />;
 }`}
 >
   <SketchDatePicker />
@@ -26,7 +26,7 @@ export function Demo() {
 | Prop       | Type                    | Default |
 | ---------- | ----------------------- | ------- |
 | `value`    | `Date`                  | —       |
-| `onChange` | `(date: Date) => void`  | —       |
+| `onValueChange` | `(date: Date \| null) => void` | —       |
 | `style`    | `CSSProperties`         | —       |
 
 See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/composed-sketchdatepicker--default),

@@ -6,7 +6,7 @@ description: SketchTextarea — a hand-drawn multi-line text input.
 `SketchTextarea` wraps a `<textarea>` in a rough.js border, giving free-text input
 the same sketched aesthetic as the rest of the design system. It fills the width of
 its container, so wrap it to control sizing. It works uncontrolled out of the box;
-pass both `value` and `onChange` to use it as a controlled input.
+pass both `value` and `onValueChange` to use it as a controlled input.
 
 ## Default
 
@@ -40,7 +40,8 @@ pass both `value` and `onChange` to use it as a controlled input.
 | `placeholder` | `string`                  | —       |
 | `disabled`    | `boolean`                 | —       |
 | `rows`        | `number`                  | `4`     |
-| `onChange`    | `(value: string) => void` | —       |
+| `onValueChange` | `(value: string) => void` | —     |
+| `onChange`    | `(event: ChangeEvent<HTMLTextAreaElement>) => void` | — |
 | `className`   | `string`                  | —       |
 | `style`       | `CSSProperties`           | —       |
 

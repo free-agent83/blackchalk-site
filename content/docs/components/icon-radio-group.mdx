@@ -5,7 +5,7 @@ description: SketchIconRadioGroup — a hand-drawn icon-and-label radio selector
 
 `SketchIconRadioGroup` renders a row (or responsive grid) of sketchy card tiles, each
 showing an icon and label. Clicking a tile selects it. It is self-managing in static
-sketches — pass both `value` and `onChange` to take full control.
+sketches — pass both `value` and `onValueChange` to take full control.
 
 ## Default
 
@@ -72,7 +72,7 @@ Set `grid` to fill a container with evenly-sized tiles. Wrap it to control the w
 | `name`     | `string`                                              | —       |
 | `options`  | `{ icon?: ReactNode, label: string, value: string }[]` | —       |
 | `value`    | `string`                                              | —       |
-| `onChange` | `(value: string) => void`                             | —       |
+| `onValueChange` | `(value: string) => void`                             | —       |
 | `grid`     | `boolean`                                             | —       |
 
 See it in the [Storybook playground](https://storybook.blackchalk.design/?path=/story/composed-sketchiconradio--group),
